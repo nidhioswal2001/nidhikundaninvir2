@@ -49,8 +49,7 @@ const photoSlots = [
   { label: "Our first photo", num: "01", src: firstPhoto },
   { label: "The proposal era", num: "02", src: proposalPhoto },
   { label: "Golden hour, golden us", num: "03", src: "/images/golden-hour.jpg" },
-  { label: "Dancing into forever", num: "04", src: "/images/dancing-into-forever.jpg" },
-  { label: "A favourite memory", num: "05", src: "/images/favourite-memory.jpg" },
+  { label: "A favourite memory", num: "04", src: "/images/favourite-memory.jpg" },
 ];
 
 const Reveal = ({ children, className = "", delay = 0 }) => (
